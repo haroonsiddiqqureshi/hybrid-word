@@ -14,7 +14,7 @@
 
 1.  โคลนที่เก็บ:
     ```sh
-    git clone <repository-url>
+    git clone https://github.com/haroonsiddiqqureshi/hybrid-word.git
     ```
 2.  ไปที่ไดเร็กทอรีของโปรเจ็กต์:
     ```sh
